@@ -15,25 +15,13 @@ Square brackets refer to common attribute sets and are explained at the bottom.
 
 	<animateTransform>
 		[common-animation-attributes]
-		attributeName
-		transform
-		additive
-		replace
-		sum
-		type
-		translate
-		rotate
-		scale
-		skewX
-		skewY
+		attributeName = "transform"
+		additive = "replace" | "sum"
+		type = "translate" | "rotate" | "scale" | "skewX" | "skewY"
 
 	<animate>
 		[common-animation-attributes]
-		attributeName
-		display
-		opacity
-		intercept
-		slope (both used inside animated feComponentTransfer nodes, shouldn't encounter unless animated color transforms have been used)
+		attributeName = "display" | "opacity" | "intercept" | "slope" (last two used inside animated feComponentTransfer nodes, shouldn't encounter unless animated color transforms have been used)
 
 
 	<use>
@@ -143,6 +131,7 @@ Square brackets refer to common attribute sets and are explained at the bottom.
 		keyTimes = <list of fractional values between 0 and 1>
 		keySplines = <list of splines, each being a series of four numbers>
 		values = <list of destination values for each keyframe>
+		fill = "freeze" (used for non-looping animations to hold them in place after completion)
 
 
 	[common-symbol-attributes]
