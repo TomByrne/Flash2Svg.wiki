@@ -25,10 +25,18 @@ This basic interactivity is also fully in SVG, no JS required.
 
 ## More complex animations
 
-Click these images to play the animation.
 The audio here is added as normal in Animate, it **does** require a tiny bit of embedded JS to play.
 The audio data itself gets embedded as Base64 data in the SVG file (i.e. no dependencies).
 
 Camera movements are using a custom feature, more information is available within the plugin.
 
-<img src="img/LoveDota.svg">
+IMG:
+<img src="img/LoveDota.svg" sandbox="allow-scripts">
+
+IFRAME:
+<iframe src="img/LoveDota.svg" sandbox="allow-scripts"></iframe>
+
+OBJECT:
+<object data="img/LoveDota.svg" sandbox="allow-scripts"></object>
+
+(Sound may not play in github due to script constraints, download the file and open in browser)
