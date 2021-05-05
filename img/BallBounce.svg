@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: flash2svg, http://dissentgraphics.com/tools/flash2svg -->
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" id="BallBounce" image-rendering="optimizeSpeed" baseProfile="basic" version="1.1" style="background-color:#cccccc" x="0px" y="0px" width="150px" height="150px" viewBox="0 0 150 150" enable-background="new 0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <defs transform="matrix(1 0 0 1 0 0) ">
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="433.789" cx="79" cy="244.6" fx="79" fy="244.6" gradientTransform="matrix(1 0 0 0.348 0 62.95)" id="radialGradient3">
+      <stop stop-color="#848484" stop-opacity="1" offset="0"/>
+      <stop stop-color="#303030" stop-opacity="1" offset="0.38039"/>
+      <stop stop-color="#000000" stop-opacity="1" offset="0.40784"/>
+      <stop stop-color="#A9A9A9" stop-opacity="1" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="Scene.__202_1" overflow="visible">
+    <g id="Background1">
+      <g id="element4">
+        <path id="path3" fill="url(#radialGradient3)" fill-opacity="1" d="M150,150 L150,0 0,0 0,150 150,150z"/>
+      </g>
+    </g>
+    <g id="Ball3">
+      <g id="Ball1_2" overflow="visible">
+        <animateTransform attributeName="transform" additive="sum" begin="0s" repeatCount="indefinite" type="translate" dur="2.417s" keyTimes="0;0.086;0.121;0.155;0.207;0.293;0.345;0.414;0.466;0.517;0.569;0.621;0.655;0.724;0.793;0.862;0.897;0.931;1" values="75,75;75,127.25;75,134.75;77.25,127.25;91.5,87.5;127.25,55.75;130.25,49.25;95.25,31;75,26;43.75,30.75;22.35,42.25;19.35,45.75;19.35,48.75;43.1,71;60.6,95.25;75,127.25;75,134.75;75,127.25;75,75" transform="matrix(1 0 0 1 0 0) "/>
+        <animateTransform attributeName="transform" additive="sum" begin="0s" repeatCount="indefinite" type="scale" dur="2.417s" keyTimes="0;0.086;0.121;0.155;0.207;0.293;0.345;0.414;0.466;0.517;0.569;0.621;0.655;0.724;0.793;0.862;0.897;0.931;1" values="1,1;1,1;1.176,0.67;1,1.009;1,1.002;1,1.002;0.878,1.156;0.983,1;0.983,1;0.984,1;0.99,1;0.852,1.132;0.858,1.132;1.067,1.032;1.034,1;1.034,1;1.176,0.67;1,1;1,1" transform="matrix(1 0 0 1 0 0) "/>
+        <animateTransform attributeName="transform" additive="sum" begin="0s" repeatCount="indefinite" type="skewX" dur="2.417s" keyTimes="0;0.086;0.121;0.155;0.207;0.293;0.345;0.414;0.466;0.517;0.569;0.621;0.655;0.724;0.793;0.862;0.897;0.931;1" values="0;0;0;7.512;3.145;0;0;0;0;0;0;0;0;0;0;0;0;0;0" transform="matrix(1 0 0 1 0 0) "/>
+        <animateTransform attributeName="transform" additive="sum" begin="0s" repeatCount="indefinite" type="skewY" dur="2.417s" keyTimes="0;0.086;0.121;0.155;0.207;0.293;0.345;0.414;0.466;0.517;0.569;0.621;0.655;0.724;0.793;0.862;0.897;0.931;1" values="0;0;0;0;0;0;8.759;3.798;0.001;-2.565;-7.017;-3.363;7.148;10.85;0;0;0;0;0" transform="matrix(1 0 0 1 0 0) "/>
+        <g id="Layer.__203">
+          <g id="element5">
+            <path id="path4" fill="#FFFFFF" fill-opacity="1" d="M16.1,-16.05 Q9.45,-22.7 0.05,-22.7 C-6.2,-22.7 -11.6,-20.5 -16.05,-16.05 -20.5,-11.6 -22.7,-6.2 -22.7,0.05 -22.7,6.3 -20.5,11.65 -16.05,16.1 -11.6,20.55 -6.2,22.8 0.05,22.8 6.3,22.8 11.65,20.55 16.1,16.1 20.55,11.65 22.8,6.3 22.8,0.05 22.8,-6.2 20.55,-11.6 16.1,-16.05z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

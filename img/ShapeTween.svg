@@ -1,0 +1,583 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: flash2svg, http://dissentgraphics.com/tools/flash2svg -->
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" id="ShapeTween" image-rendering="optimizeSpeed" baseProfile="basic" version="1.1" style="background-color:#000000" x="0px" y="0px" width="150px" height="150px" viewBox="0 0 150 150" enable-background="new 0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <defs transform="matrix(1 0 0 1 0 0) ">
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.15" cy="50.65" fx="65.15" fy="50.65" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient153">
+      <stop stop-color="#3E4091" stop-opacity="1" offset="0"/>
+      <stop stop-color="#333586" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.25" cy="50.75" fx="65.25" fy="50.75" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient154">
+      <stop stop-color="#474896" stop-opacity="1" offset="0"/>
+      <stop stop-color="#303280" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.4" cy="50.9" fx="65.4" fy="50.9" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient155">
+      <stop stop-color="#4F519B" stop-opacity="1" offset="0"/>
+      <stop stop-color="#2E307A" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.5" cy="51" fx="65.5" fy="51" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient156">
+      <stop stop-color="#585AA0" stop-opacity="1" offset="0"/>
+      <stop stop-color="#2C2D74" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.65" cy="51.15" fx="65.65" fy="51.15" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient157">
+      <stop stop-color="#6162A5" stop-opacity="1" offset="0"/>
+      <stop stop-color="#292B6E" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.75" cy="51.25" fx="65.75" fy="51.25" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient158">
+      <stop stop-color="#6A6BAA" stop-opacity="1" offset="0"/>
+      <stop stop-color="#272967" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.85" cy="51.35" fx="65.85" fy="51.35" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient159">
+      <stop stop-color="#7274AF" stop-opacity="1" offset="0"/>
+      <stop stop-color="#252661" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66" cy="51.5" fx="66" fy="51.5" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient160">
+      <stop stop-color="#7B7DB4" stop-opacity="1" offset="0"/>
+      <stop stop-color="#23245B" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.1" cy="51.6" fx="66.1" fy="51.6" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient161">
+      <stop stop-color="#8485B9" stop-opacity="1" offset="0"/>
+      <stop stop-color="#202155" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.2" cy="51.7" fx="66.2" fy="51.7" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient162">
+      <stop stop-color="#8D8EBE" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1E1F4F" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.35" cy="51.85" fx="66.35" fy="51.85" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient163">
+      <stop stop-color="#9697C3" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1C1D49" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.45" cy="51.95" fx="66.45" fy="51.95" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient164">
+      <stop stop-color="#9E9FC8" stop-opacity="1" offset="0"/>
+      <stop stop-color="#191A43" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.6" cy="52.1" fx="66.6" fy="52.1" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient165">
+      <stop stop-color="#A7A8CD" stop-opacity="1" offset="0"/>
+      <stop stop-color="#17183D" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.7" cy="52.2" fx="66.7" fy="52.2" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient166">
+      <stop stop-color="#B0B1D2" stop-opacity="1" offset="0"/>
+      <stop stop-color="#151637" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.8" cy="52.3" fx="66.8" fy="52.3" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient167">
+      <stop stop-color="#B9B9D7" stop-opacity="1" offset="0"/>
+      <stop stop-color="#121331" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.95" cy="52.45" fx="66.95" fy="52.45" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient168">
+      <stop stop-color="#C2C2DC" stop-opacity="1" offset="0"/>
+      <stop stop-color="#10112B" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.05" cy="52.55" fx="67.05" fy="52.55" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient169">
+      <stop stop-color="#CACBE1" stop-opacity="1" offset="0"/>
+      <stop stop-color="#0E0E25" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.15" cy="52.65" fx="67.15" fy="52.65" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient170">
+      <stop stop-color="#D3D4E6" stop-opacity="1" offset="0"/>
+      <stop stop-color="#0C0C1E" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.3" cy="52.8" fx="67.3" fy="52.8" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient171">
+      <stop stop-color="#DCDCEB" stop-opacity="1" offset="0"/>
+      <stop stop-color="#090A18" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.4" cy="52.9" fx="67.4" fy="52.9" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient172">
+      <stop stop-color="#E5E5F0" stop-opacity="1" offset="0"/>
+      <stop stop-color="#070712" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.55" cy="53.05" fx="67.55" fy="53.05" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient173">
+      <stop stop-color="#EDEEF5" stop-opacity="1" offset="0"/>
+      <stop stop-color="#05050C" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.65" cy="53.15" fx="67.65" fy="53.15" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient174">
+      <stop stop-color="#F6F6FA" stop-opacity="1" offset="0"/>
+      <stop stop-color="#020206" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.75" cy="53.25" fx="67.75" fy="53.25" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient175">
+      <stop stop-color="#FFFFFF" stop-opacity="1" offset="0"/>
+      <stop stop-color="#000000" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.85" cy="53.45" fx="67.85" fy="53.45" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient176">
+      <stop stop-color="#F8F8FB" stop-opacity="1" offset="0"/>
+      <stop stop-color="#020205" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.75" cy="53.4" fx="67.75" fy="53.4" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient177">
+      <stop stop-color="#F1F1F7" stop-opacity="1" offset="0"/>
+      <stop stop-color="#04040A" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.7" cy="53.25" fx="67.7" fy="53.25" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient178">
+      <stop stop-color="#EAEAF3" stop-opacity="1" offset="0"/>
+      <stop stop-color="#05060E" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.6" cy="53.25" fx="67.6" fy="53.25" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient179">
+      <stop stop-color="#E3E3EF" stop-opacity="1" offset="0"/>
+      <stop stop-color="#070813" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.5" cy="53.1" fx="67.5" fy="53.1" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient180">
+      <stop stop-color="#DCDDEB" stop-opacity="1" offset="0"/>
+      <stop stop-color="#090918" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.4" cy="53" fx="67.4" fy="53" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient181">
+      <stop stop-color="#D5D6E7" stop-opacity="1" offset="0"/>
+      <stop stop-color="#0B0B1D" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.3" cy="52.95" fx="67.3" fy="52.95" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient182">
+      <stop stop-color="#CECFE3" stop-opacity="1" offset="0"/>
+      <stop stop-color="#0D0D22" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.25" cy="52.8" fx="67.25" fy="52.8" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient183">
+      <stop stop-color="#C7C8DF" stop-opacity="1" offset="0"/>
+      <stop stop-color="#0F0F27" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67.1" cy="52.75" fx="67.1" fy="52.75" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient184">
+      <stop stop-color="#C0C1DB" stop-opacity="1" offset="0"/>
+      <stop stop-color="#10112B" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="67" cy="52.6" fx="67" fy="52.6" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient185">
+      <stop stop-color="#B9BAD7" stop-opacity="1" offset="0"/>
+      <stop stop-color="#121330" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.9" cy="52.55" fx="66.9" fy="52.55" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient186">
+      <stop stop-color="#B2B3D3" stop-opacity="1" offset="0"/>
+      <stop stop-color="#141535" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.85" cy="52.45" fx="66.85" fy="52.45" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient187">
+      <stop stop-color="#ABACCF" stop-opacity="1" offset="0"/>
+      <stop stop-color="#16173A" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.8" cy="52.35" fx="66.8" fy="52.35" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient188">
+      <stop stop-color="#A4A5CB" stop-opacity="1" offset="0"/>
+      <stop stop-color="#18193F" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.65" cy="52.3" fx="66.65" fy="52.3" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient189">
+      <stop stop-color="#9D9EC7" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1A1B44" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.55" cy="52.15" fx="66.55" fy="52.15" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient190">
+      <stop stop-color="#9798C4" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1B1C48" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.45" cy="52.1" fx="66.45" fy="52.1" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient191">
+      <stop stop-color="#9091C0" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1D1E4D" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.4" cy="51.95" fx="66.4" fy="51.95" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient192">
+      <stop stop-color="#898ABC" stop-opacity="1" offset="0"/>
+      <stop stop-color="#1F2052" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.25" cy="51.85" fx="66.25" fy="51.85" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient193">
+      <stop stop-color="#8283B8" stop-opacity="1" offset="0"/>
+      <stop stop-color="#212257" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.15" cy="51.8" fx="66.15" fy="51.8" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient194">
+      <stop stop-color="#7B7CB4" stop-opacity="1" offset="0"/>
+      <stop stop-color="#23245C" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66.1" cy="51.7" fx="66.1" fy="51.7" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient195">
+      <stop stop-color="#7475B0" stop-opacity="1" offset="0"/>
+      <stop stop-color="#252661" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="66" cy="51.65" fx="66" fy="51.65" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient196">
+      <stop stop-color="#6D6EAC" stop-opacity="1" offset="0"/>
+      <stop stop-color="#262865" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.95" cy="51.5" fx="65.95" fy="51.5" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient197">
+      <stop stop-color="#6667A8" stop-opacity="1" offset="0"/>
+      <stop stop-color="#282A6A" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.8" cy="51.45" fx="65.8" fy="51.45" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient198">
+      <stop stop-color="#5F60A4" stop-opacity="1" offset="0"/>
+      <stop stop-color="#2A2C6F" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.7" cy="51.3" fx="65.7" fy="51.3" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient199">
+      <stop stop-color="#5859A0" stop-opacity="1" offset="0"/>
+      <stop stop-color="#2C2E74" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.6" cy="51.2" fx="65.6" fy="51.2" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient200">
+      <stop stop-color="#51539C" stop-opacity="1" offset="0"/>
+      <stop stop-color="#2E2F79" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.5" cy="51.15" fx="65.5" fy="51.15" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient201">
+      <stop stop-color="#4A4C98" stop-opacity="1" offset="0"/>
+      <stop stop-color="#30317E" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.45" cy="51" fx="65.45" fy="51" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient202">
+      <stop stop-color="#434594" stop-opacity="1" offset="0"/>
+      <stop stop-color="#313382" stop-opacity="1" offset="1"/>
+    </radialGradient>
+    <radialGradient gradientUnits="userSpaceOnUse" color-interpolation="sRGB" r="70.313" cx="65.35" cy="51" fx="65.35" fy="51" gradientTransform="matrix(1 0 0 1 0.05 0.05)" id="radialGradient203">
+      <stop stop-color="#3C3E90" stop-opacity="1" offset="0"/>
+      <stop stop-color="#333587" stop-opacity="1" offset="1"/>
+    </radialGradient>
+  </defs>
+  <g id="Scene.__201.__20copy_1" overflow="visible">
+    <g id="Layer.__202">
+      <g id="element53">
+        <path id="path106" fill="#35378C" fill-opacity="1" d="M107.4,46.95 L43.75,46.95 43.75,104.15 107.4,104.15 107.4,46.95z"/>
+        <path id="path107" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M107.4,46.95 L43.75,46.95 43.75,104.15 107.4,104.15 107.4,46.95z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.981;1" values="none;inline;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__203">
+      <g id="element54">
+        <path id="path108" fill="url(#radialGradient153)" fill-opacity="1" d="M107.2,73.05 Q106.8,59.75 103.1,46.75 C93.05,46.75 83,46.9 73.05,47.2 63.1,47.5 53.35,47.85 43.7,48.3 43.7,58.35 43.85,68.4 44.15,78.35 44.4,87.2 44.75,95.9 45.1,104.5 46.2,104.55 47.3,104.55 48.4,104.55 58.45,104.55 68.45,104.4 78.4,104.1 88.3,103.8 98.05,103.45 107.65,103 107.65,92.95 107.5,83 107.2,73.05z"/>
+        <path id="path109" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M107.2,73.05 Q106.8,59.75 103.1,46.75 C93.05,46.75 83,46.9 73.05,47.2 63.1,47.5 53.35,47.85 43.7,48.3 43.7,58.35 43.85,68.4 44.15,78.35 44.4,87.2 44.75,95.9 45.1,104.5 46.2,104.55 47.3,104.55 48.4,104.55 58.45,104.55 68.45,104.4 78.4,104.1 88.3,103.8 98.05,103.45 107.65,103 107.65,92.95 107.5,83 107.2,73.05z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.962;0.981;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__204">
+      <g id="element55">
+        <path id="path110" fill="url(#radialGradient154)" fill-opacity="1" d="M107,72.15 Q106.2,59 101.95,46.6 C91.9,46.6 81.95,46.9 72.15,47.5 62.35,48.1 52.85,48.8 43.65,49.65 43.65,59.7 43.95,69.65 44.55,79.45 45.1,88.2 45.7,96.65 46.45,104.9 47.55,104.9 48.65,104.9 49.75,104.9 59.8,104.9 69.7,104.6 79.5,104 89.25,103.4 98.7,102.7 107.85,101.85 107.85,91.8 107.55,81.9 107,72.15z"/>
+        <path id="path111" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M107,72.15 Q106.2,59 101.95,46.6 C91.9,46.6 81.95,46.9 72.15,47.5 62.35,48.1 52.85,48.8 43.65,49.65 43.65,59.7 43.95,69.65 44.55,79.45 45.1,88.2 45.7,96.65 46.45,104.9 47.55,104.9 48.65,104.9 49.75,104.9 59.8,104.9 69.7,104.6 79.5,104 89.25,103.4 98.7,102.7 107.85,101.85 107.85,91.8 107.55,81.9 107,72.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.943;0.962;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__205">
+      <g id="element56">
+        <path id="path112" fill="url(#radialGradient155)" fill-opacity="1" d="M106.8,71.3 Q105.6,58.35 100.85,46.45 C90.8,46.45 80.95,46.9 71.3,47.8 61.65,48.7 52.45,49.8 43.7,51.05 43.7,61.1 44.15,70.95 45,80.6 45.8,89.2 46.75,97.45 47.85,105.3 48.95,105.35 50.05,105.35 51.1,105.35 61.15,105.35 71,104.9 80.65,104 90.25,103.1 99.4,102 108.15,100.75 108.15,90.75 107.7,80.95 106.8,71.3z"/>
+        <path id="path113" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M106.8,71.3 Q105.6,58.35 100.85,46.45 C90.8,46.45 80.95,46.9 71.3,47.8 61.65,48.7 52.45,49.8 43.7,51.05 43.7,61.1 44.15,70.95 45,80.6 45.8,89.2 46.75,97.45 47.85,105.3 48.95,105.35 50.05,105.35 51.1,105.35 61.15,105.35 71,104.9 80.65,104 90.25,103.1 99.4,102 108.15,100.75 108.15,90.75 107.7,80.95 106.8,71.3z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.925;0.943;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__206">
+      <g id="element57">
+        <path id="path114" fill="url(#radialGradient156)" fill-opacity="1" d="M108.4,99.65 Q108.4,84.65 106.6,70.35 C105.55,61.85 103.25,53.85 99.7,46.3 89.65,46.3 79.9,46.9 70.35,48.05 60.85,49.25 51.95,50.7 43.65,52.35 43.65,62.4 44.25,72.15 45.45,81.7 46.5,90.15 47.75,98.15 49.2,105.7 50.3,105.7 51.4,105.7 52.45,105.7 62.5,105.7 72.25,105.1 81.75,103.95 91.2,102.75 100.1,101.3 108.4,99.65z"/>
+        <path id="path115" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M108.4,99.65 Q108.4,84.65 106.6,70.35 C105.55,61.85 103.25,53.85 99.7,46.3 89.65,46.3 79.9,46.9 70.35,48.05 60.85,49.25 51.95,50.7 43.65,52.35 43.65,62.4 44.25,72.15 45.45,81.7 46.5,90.15 47.75,98.15 49.2,105.7 50.3,105.7 51.4,105.7 52.45,105.7 62.5,105.7 72.25,105.1 81.75,103.95 91.2,102.75 100.1,101.3 108.4,99.65z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.906;0.925;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__207">
+      <g id="element58">
+        <path id="path116" fill="url(#radialGradient157)" fill-opacity="1" d="M108.7,98.55 Q108.7,83.55 106.45,69.5 C105.1,61.15 102.5,53.35 98.6,46.15 88.6,46.15 78.9,46.9 69.5,48.4 60.15,49.85 51.5,51.65 43.65,53.75 43.65,63.8 44.4,73.5 45.9,82.85 47.25,91.2 48.8,98.95 50.6,106.1 51.7,106.15 52.8,106.15 53.85,106.15 63.85,106.15 73.55,105.4 82.9,103.9 92.25,102.45 100.85,100.65 108.7,98.55z"/>
+        <path id="path117" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M108.7,98.55 Q108.7,83.55 106.45,69.5 C105.1,61.15 102.5,53.35 98.6,46.15 88.6,46.15 78.9,46.9 69.5,48.4 60.15,49.85 51.5,51.65 43.65,53.75 43.65,63.8 44.4,73.5 45.9,82.85 47.25,91.2 48.8,98.95 50.6,106.1 51.7,106.15 52.8,106.15 53.85,106.15 63.85,106.15 73.55,105.4 82.9,103.9 92.25,102.45 100.85,100.65 108.7,98.55z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.887;0.906;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__208">
+      <g id="element59">
+        <path id="path118" fill="url(#radialGradient158)" fill-opacity="1" d="M108.9,97.4 Q108.9,82.45 106.25,68.6 C104.65,60.35 101.7,52.85 97.45,46 87.5,46 77.85,46.9 68.6,48.65 59.4,50.45 51.05,52.6 43.6,55.1 43.6,65.1 44.5,74.7 46.3,83.95 47.9,92.2 49.8,99.7 52,106.5 53.05,106.5 54.1,106.5 55.2,106.5 65.15,106.5 74.75,105.6 84,103.85 93.2,102.05 101.5,99.9 108.9,97.4z"/>
+        <path id="path119" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M108.9,97.4 Q108.9,82.45 106.25,68.6 C104.65,60.35 101.7,52.85 97.45,46 87.5,46 77.85,46.9 68.6,48.65 59.4,50.45 51.05,52.6 43.6,55.1 43.6,65.1 44.5,74.7 46.3,83.95 47.9,92.2 49.8,99.7 52,106.5 53.05,106.5 54.1,106.5 55.2,106.5 65.15,106.5 74.75,105.6 84,103.85 93.2,102.05 101.5,99.9 108.9,97.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.868;0.887;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__209">
+      <g id="element60">
+        <path id="path120" fill="url(#radialGradient159)" fill-opacity="1" d="M109.15,96.25 Q109.15,81.35 106.05,67.7 C104.2,59.55 100.95,52.25 96.3,45.8 86.35,45.8 76.8,46.85 67.7,48.9 58.65,51 50.6,53.5 43.6,56.45 43.6,66.4 44.65,75.95 46.7,85.05 48.55,93.15 50.8,100.4 53.35,106.85 54.4,106.9 55.45,106.9 56.5,106.9 66.5,106.9 76.05,105.85 85.1,103.8 94.15,101.7 102.2,99.2 109.15,96.25z"/>
+        <path id="path121" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" d="M109.15,96.25 Q109.15,81.35 106.05,67.7 C104.2,59.55 100.95,52.25 96.3,45.8 86.35,45.8 76.8,46.85 67.7,48.9 58.65,51 50.6,53.5 43.6,56.45 43.6,66.4 44.65,75.95 46.7,85.05 48.55,93.15 50.8,100.4 53.35,106.85 54.4,106.9 55.45,106.9 56.5,106.9 66.5,106.9 76.05,105.85 85.1,103.8 94.15,101.7 102.2,99.2 109.15,96.25z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.849;0.868;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__210">
+      <g id="element61">
+        <path id="path122" fill="url(#radialGradient160)" fill-opacity="1" d="M109.45,95.15 Q109.45,80.25 105.9,66.85 C103.75,58.85 100.2,51.8 95.2,45.65 85.25,45.65 75.8,46.85 66.85,49.25 57.9,51.6 50.15,54.5 43.6,57.85 43.6,67.8 44.8,77.25 47.15,86.2 49.3,94.2 51.8,101.25 54.75,107.3 55.8,107.35 56.85,107.35 57.9,107.35 67.85,107.35 77.3,106.15 86.25,103.75 95.2,101.4 102.9,98.5 109.45,95.15z"/>
+        <path id="path123" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M109.45,95.15 Q109.45,80.25 105.9,66.85 C103.75,58.85 100.2,51.8 95.2,45.65 85.25,45.65 75.8,46.85 66.85,49.25 57.9,51.6 50.15,54.5 43.6,57.85 43.6,67.8 44.8,77.25 47.15,86.2 49.3,94.2 51.8,101.25 54.75,107.3 55.8,107.35 56.85,107.35 57.9,107.35 67.85,107.35 77.3,106.15 86.25,103.75 95.2,101.4 102.9,98.5 109.45,95.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.83;0.849;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__211">
+      <g id="element62">
+        <path id="path124" fill="url(#radialGradient161)" fill-opacity="1" d="M109.7,94 Q109.7,79.15 105.65,65.95 C103.25,58.05 99.4,51.25 94.05,45.5 84.1,45.5 74.75,46.85 65.95,49.5 57.15,52.15 49.7,55.4 43.55,59.2 43.55,69.15 44.9,78.5 47.55,87.3 49.95,95.15 52.8,101.95 56.1,107.65 57.15,107.7 58.2,107.7 59.25,107.7 69.2,107.7 78.55,106.35 87.35,103.7 96.1,101.05 103.55,97.8 109.7,94z"/>
+        <path id="path125" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" d="M109.7,94 Q109.7,79.15 105.65,65.95 C103.25,58.05 99.4,51.25 94.05,45.5 84.1,45.5 74.75,46.85 65.95,49.5 57.15,52.15 49.7,55.4 43.55,59.2 43.55,69.15 44.9,78.5 47.55,87.3 49.95,95.15 52.8,101.95 56.1,107.65 57.15,107.7 58.2,107.7 59.25,107.7 69.2,107.7 78.55,106.35 87.35,103.7 96.1,101.05 103.55,97.8 109.7,94z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.811;0.83;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__212">
+      <g id="element63">
+        <path id="path126" fill="url(#radialGradient162)" fill-opacity="1" d="M109.9,92.85 Q109.9,78.05 105.45,65.05 C102.8,57.3 98.6,50.7 92.9,45.3 83,45.3 73.7,46.8 65.05,49.75 56.4,52.75 49.2,56.35 43.5,60.55 43.5,70.45 45,79.75 47.95,88.4 50.6,96.15 53.8,102.7 57.45,108.05 58.5,108.1 59.55,108.1 60.6,108.1 70.5,108.1 79.8,106.6 88.45,103.65 97.1,100.65 104.25,97.05 109.9,92.85z"/>
+        <path id="path127" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round" d="M109.9,92.85 Q109.9,78.05 105.45,65.05 C102.8,57.3 98.6,50.7 92.9,45.3 83,45.3 73.7,46.8 65.05,49.75 56.4,52.75 49.2,56.35 43.5,60.55 43.5,70.45 45,79.75 47.95,88.4 50.6,96.15 53.8,102.7 57.45,108.05 58.5,108.1 59.55,108.1 60.6,108.1 70.5,108.1 79.8,106.6 88.45,103.65 97.1,100.65 104.25,97.05 109.9,92.85z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.792;0.811;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__213">
+      <g id="element64">
+        <path id="path128" fill="url(#radialGradient163)" fill-opacity="1" d="M110.2,91.75 Q110.2,76.95 105.3,64.2 C102.35,56.55 97.85,50.25 91.8,45.2 81.95,45.2 72.75,46.85 64.2,50.1 55.65,53.35 48.75,57.3 43.5,61.95 43.5,71.8 45.15,81 48.4,89.55 51.35,97.2 54.8,103.5 58.85,108.45 59.9,108.5 60.95,108.5 62,108.5 71.85,108.5 81.05,106.85 89.6,103.6 98.1,100.35 104.95,96.4 110.2,91.75z"/>
+        <path id="path129" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M110.2,91.75 Q110.2,76.95 105.3,64.2 C102.35,56.55 97.85,50.25 91.8,45.2 81.95,45.2 72.75,46.85 64.2,50.1 55.65,53.35 48.75,57.3 43.5,61.95 43.5,71.8 45.15,81 48.4,89.55 51.35,97.2 54.8,103.5 58.85,108.45 59.9,108.5 60.95,108.5 62,108.5 71.85,108.5 81.05,106.85 89.6,103.6 98.1,100.35 104.95,96.4 110.2,91.75z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.774;0.792;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__214">
+      <g id="element65">
+        <path id="path130" fill="url(#radialGradient164)" fill-opacity="1" d="M110.45,90.65 Q110.45,75.85 105.1,63.25 C101.9,55.75 97.1,49.65 90.7,45 80.8,45 71.65,46.8 63.25,50.35 54.9,53.9 48.3,58.2 43.5,63.25 43.5,73.15 45.3,82.3 48.85,90.7 52.05,98.15 55.85,104.2 60.2,108.85 61.25,108.9 62.25,108.9 63.3,108.9 73.2,108.9 82.35,107.1 90.7,103.55 99.05,100 105.65,95.7 110.45,90.65z"/>
+        <path id="path131" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.85" stroke-linecap="round" stroke-linejoin="round" d="M110.45,90.65 Q110.45,75.85 105.1,63.25 C101.9,55.75 97.1,49.65 90.7,45 80.8,45 71.65,46.8 63.25,50.35 54.9,53.9 48.3,58.2 43.5,63.25 43.5,73.15 45.3,82.3 48.85,90.7 52.05,98.15 55.85,104.2 60.2,108.85 61.25,108.9 62.25,108.9 63.3,108.9 73.2,108.9 82.35,107.1 90.7,103.55 99.05,100 105.65,95.7 110.45,90.65z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.755;0.774;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__215">
+      <g id="element66">
+        <path id="path132" fill="url(#radialGradient165)" fill-opacity="1" d="M110.75,89.55 Q110.75,74.75 104.95,62.4 C101.5,55.05 96.35,49.2 89.6,44.9 79.75,44.9 70.65,46.85 62.4,50.7 54.15,54.55 47.85,59.2 43.5,64.65 43.5,74.5 45.45,83.6 49.3,91.85 52.75,99.2 56.85,105 61.6,109.25 62.65,109.3 63.65,109.3 64.7,109.3 74.55,109.3 83.6,107.35 91.85,103.5 100.1,99.65 106.4,95 110.75,89.55z"/>
+        <path id="path133" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.09" stroke-linecap="round" stroke-linejoin="round" d="M110.75,89.55 Q110.75,74.75 104.95,62.4 C101.5,55.05 96.35,49.2 89.6,44.9 79.75,44.9 70.65,46.85 62.4,50.7 54.15,54.55 47.85,59.2 43.5,64.65 43.5,74.5 45.45,83.6 49.3,91.85 52.75,99.2 56.85,105 61.6,109.25 62.65,109.3 63.65,109.3 64.7,109.3 74.55,109.3 83.6,107.35 91.85,103.5 100.1,99.65 106.4,95 110.75,89.55z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.736;0.755;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__216">
+      <g id="element67">
+        <path id="path134" fill="url(#radialGradient166)" fill-opacity="1" d="M110.95,88.4 Q110.95,73.65 104.75,61.5 C101,54.25 95.6,48.65 88.45,44.7 78.6,44.7 69.65,46.8 61.5,50.95 53.4,55.1 47.4,60.15 43.45,66 43.45,75.85 45.55,84.8 49.7,92.95 53.45,100.2 57.85,105.75 62.95,109.65 64,109.7 65,109.7 66.05,109.7 75.9,109.7 84.85,107.6 92.95,103.45 101.05,99.3 107.05,94.25 110.95,88.4z"/>
+        <path id="path135" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" d="M110.95,88.4 Q110.95,73.65 104.75,61.5 C101,54.25 95.6,48.65 88.45,44.7 78.6,44.7 69.65,46.8 61.5,50.95 53.4,55.1 47.4,60.15 43.45,66 43.45,75.85 45.55,84.8 49.7,92.95 53.45,100.2 57.85,105.75 62.95,109.65 64,109.7 65,109.7 66.05,109.7 75.9,109.7 84.85,107.6 92.95,103.45 101.05,99.3 107.05,94.25 110.95,88.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.717;0.736;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__217">
+      <g id="element68">
+        <path id="path136" fill="url(#radialGradient167)" fill-opacity="1" d="M111.2,87.25 Q111.2,72.55 104.5,60.6 C100.5,53.45 94.75,48.1 87.3,44.55 77.45,44.55 68.55,46.75 60.6,51.2 52.65,55.65 46.9,61.05 43.4,67.35 43.4,77.2 45.65,86.1 50.1,94.05 54.1,101.15 58.85,106.45 64.3,110 65.35,110.05 66.35,110.05 67.4,110.05 77.2,110.05 86.1,107.85 94.05,103.4 102,98.95 107.7,93.55 111.2,87.25z"/>
+        <path id="path137" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.55" stroke-linecap="round" stroke-linejoin="round" d="M111.2,87.25 Q111.2,72.55 104.5,60.6 C100.5,53.45 94.75,48.1 87.3,44.55 77.45,44.55 68.55,46.75 60.6,51.2 52.65,55.65 46.9,61.05 43.4,67.35 43.4,77.2 45.65,86.1 50.1,94.05 54.1,101.15 58.85,106.45 64.3,110 65.35,110.05 66.35,110.05 67.4,110.05 77.2,110.05 86.1,107.85 94.05,103.4 102,98.95 107.7,93.55 111.2,87.25z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.698;0.717;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__218">
+      <g id="element69">
+        <path id="path138" fill="url(#radialGradient168)" fill-opacity="1" d="M111.5,86.15 Q111.5,71.45 104.35,59.75 C100.1,52.75 94.05,47.65 86.2,44.4 76.4,44.4 67.6,46.8 59.75,51.55 51.9,56.3 46.45,62 43.4,68.75 43.4,78.55 45.8,87.35 50.55,95.2 54.8,102.2 59.85,107.3 65.7,110.45 66.75,110.5 67.75,110.5 68.8,110.5 78.55,110.5 87.35,108.1 95.2,103.35 103,98.6 108.45,92.9 111.5,86.15z"/>
+        <path id="path139" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" d="M111.5,86.15 Q111.5,71.45 104.35,59.75 C100.1,52.75 94.05,47.65 86.2,44.4 76.4,44.4 67.6,46.8 59.75,51.55 51.9,56.3 46.45,62 43.4,68.75 43.4,78.55 45.8,87.35 50.55,95.2 54.8,102.2 59.85,107.3 65.7,110.45 66.75,110.5 67.75,110.5 68.8,110.5 78.55,110.5 87.35,108.1 95.2,103.35 103,98.6 108.45,92.9 111.5,86.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.679;0.698;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__219">
+      <g id="element70">
+        <path id="path140" fill="url(#radialGradient169)" fill-opacity="1" d="M111.75,85 Q111.75,70.35 104.15,58.85 C99.6,51.95 93.25,47.05 85.05,44.2 75.25,44.2 66.5,46.75 58.85,51.8 51.15,56.85 46,62.95 43.4,70.1 43.4,79.85 45.9,88.6 50.95,96.3 55.5,103.15 60.85,108 67.05,110.8 68.1,110.85 69.1,110.9 70.1,110.9 79.9,110.9 88.65,108.35 96.3,103.3 103.95,98.25 109.1,92.15 111.75,85z"/>
+        <path id="path141" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.05" stroke-linecap="round" stroke-linejoin="round" d="M111.75,85 Q111.75,70.35 104.15,58.85 C99.6,51.95 93.25,47.05 85.05,44.2 75.25,44.2 66.5,46.75 58.85,51.8 51.15,56.85 46,62.95 43.4,70.1 43.4,79.85 45.9,88.6 50.95,96.3 55.5,103.15 60.85,108 67.05,110.8 68.1,110.85 69.1,110.9 70.1,110.9 79.9,110.9 88.65,108.35 96.3,103.3 103.95,98.25 109.1,92.15 111.75,85z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.66;0.679;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__220">
+      <g id="element71">
+        <path id="path142" fill="url(#radialGradient170)" fill-opacity="1" d="M111.95,83.85 Q111.95,69.25 103.95,57.95 C99.15,51.2 92.45,46.55 83.9,44.05 74.15,44.05 65.5,46.7 57.95,52.05 50.4,57.4 45.55,63.9 43.35,71.45 43.35,81.2 46,89.85 51.35,97.4 56.15,104.15 61.85,108.75 68.45,111.2 69.4,111.25 70.4,111.25 71.45,111.25 81.2,111.25 89.85,108.6 97.4,103.25 104.95,97.9 109.8,91.4 111.95,83.85z"/>
+        <path id="path143" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round" d="M111.95,83.85 Q111.95,69.25 103.95,57.95 C99.15,51.2 92.45,46.55 83.9,44.05 74.15,44.05 65.5,46.7 57.95,52.05 50.4,57.4 45.55,63.9 43.35,71.45 43.35,81.2 46,89.85 51.35,97.4 56.15,104.15 61.85,108.75 68.45,111.2 69.4,111.25 70.4,111.25 71.45,111.25 81.2,111.25 89.85,108.6 97.4,103.25 104.95,97.9 109.8,91.4 111.95,83.85z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.642;0.66;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__221">
+      <g id="element72">
+        <path id="path144" fill="url(#radialGradient171)" fill-opacity="1" d="M112.25,82.75 Q112.25,68.15 103.8,57.1 C98.75,50.45 91.75,46.05 82.8,43.9 73.05,43.9 64.5,46.75 57.1,52.4 49.7,58.05 45.1,64.85 43.35,72.85 43.35,82.6 46.15,91.15 51.8,98.55 56.85,105.2 62.9,109.55 69.85,111.6 70.8,111.65 71.8,111.7 72.85,111.7 82.6,111.7 91.15,108.85 98.55,103.2 105.95,97.55 110.5,90.75 112.25,82.75z"/>
+        <path id="path145" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M112.25,82.75 Q112.25,68.15 103.8,57.1 C98.75,50.45 91.75,46.05 82.8,43.9 73.05,43.9 64.5,46.75 57.1,52.4 49.7,58.05 45.1,64.85 43.35,72.85 43.35,82.6 46.15,91.15 51.8,98.55 56.85,105.2 62.9,109.55 69.85,111.6 70.8,111.65 71.8,111.7 72.85,111.7 82.6,111.7 91.15,108.85 98.55,103.2 105.95,97.55 110.5,90.75 112.25,82.75z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.623;0.642;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__222">
+      <g id="element73">
+        <path id="path146" fill="url(#radialGradient172)" fill-opacity="1" d="M112.5,81.65 Q112.5,67.05 103.6,56.15 C98.25,49.65 90.95,45.5 81.65,43.75 71.9,43.75 63.4,46.7 56.15,52.65 48.9,58.6 44.65,65.75 43.3,74.15 43.3,83.9 46.3,92.4 52.25,99.65 57.6,106.15 63.9,110.25 71.2,112 72.15,112.05 73.15,112.05 74.2,112.05 83.9,112.05 92.4,109.1 99.65,103.15 106.9,97.2 111.2,90.05 112.5,81.65z"/>
+        <path id="path147" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.75" stroke-linecap="round" stroke-linejoin="round" d="M112.5,81.65 Q112.5,67.05 103.6,56.15 C98.25,49.65 90.95,45.5 81.65,43.75 71.9,43.75 63.4,46.7 56.15,52.65 48.9,58.6 44.65,65.75 43.3,74.15 43.3,83.9 46.3,92.4 52.25,99.65 57.6,106.15 63.9,110.25 71.2,112 72.15,112.05 73.15,112.05 74.2,112.05 83.9,112.05 92.4,109.1 99.65,103.15 106.9,97.2 111.2,90.05 112.5,81.65z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.604;0.623;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__223">
+      <g id="element74">
+        <path id="path148" fill="url(#radialGradient173)" fill-opacity="1" d="M112.8,80.55 Q112.8,66 103.4,55.3 C97.8,48.95 90.2,45.05 80.55,43.6 70.85,43.6 62.45,46.7 55.3,52.95 48.2,59.2 44.2,66.7 43.35,75.55 43.35,85.25 46.45,93.65 52.7,100.8 58.3,107.15 64.95,111.05 72.6,112.4 73.55,112.45 74.55,112.5 75.55,112.5 85.3,112.5 93.7,109.4 100.8,103.15 107.9,96.9 111.9,89.4 112.8,80.55z"/>
+        <path id="path149" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M112.8,80.55 Q112.8,66 103.4,55.3 C97.8,48.95 90.2,45.05 80.55,43.6 70.85,43.6 62.45,46.7 55.3,52.95 48.2,59.2 44.2,66.7 43.35,75.55 43.35,85.25 46.45,93.65 52.7,100.8 58.3,107.15 64.95,111.05 72.6,112.4 73.55,112.45 74.55,112.5 75.55,112.5 85.3,112.5 93.7,109.4 100.8,103.15 107.9,96.9 111.9,89.4 112.8,80.55z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.585;0.604;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__224">
+      <g id="element75">
+        <path id="path150" fill="url(#radialGradient174)" fill-opacity="1" d="M113,79.4 Q113,64.85 103.2,54.4 C97.35,48.15 89.4,44.5 79.4,43.45 69.7,43.45 61.35,46.7 54.4,53.25 47.45,59.8 43.75,67.65 43.3,76.9 43.3,86.6 46.55,94.95 53.1,101.9 58.95,108.15 65.9,111.8 73.95,112.8 74.9,112.85 75.9,112.85 76.9,112.85 86.6,112.85 94.95,109.6 101.9,103.05 108.85,96.5 112.55,88.65 113,79.4z"/>
+        <path id="path151" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round" d="M113,79.4 Q113,64.85 103.2,54.4 C97.35,48.15 89.4,44.5 79.4,43.45 69.7,43.45 61.35,46.7 54.4,53.25 47.45,59.8 43.75,67.65 43.3,76.9 43.3,86.6 46.55,94.95 53.1,101.9 58.95,108.15 65.9,111.8 73.95,112.8 74.9,112.85 75.9,112.85 76.9,112.85 86.6,112.85 94.95,109.6 101.9,103.05 108.85,96.5 112.55,88.65 113,79.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.566;0.585;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__225">
+      <g id="element76">
+        <path id="path152" fill="url(#radialGradient175)" fill-opacity="1" d="M113.25,78.25 Q113.25,63.75 103,53.5 C96.15,46.65 87.9,43.25 78.25,43.25 68.6,43.25 60.35,46.65 53.5,53.5 46.65,60.35 43.25,68.6 43.25,78.25 43.25,87.9 46.65,96.15 53.5,103 60.35,109.85 68.6,113.25 78.25,113.25 87.9,113.25 96.15,109.85 103,103 109.85,96.15 113.25,87.9 113.25,78.25z"/>
+        <path id="path153" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="6.45" stroke-linecap="round" stroke-linejoin="round" d="M113.25,78.25 Q113.25,63.75 103,53.5 C96.15,46.65 87.9,43.25 78.25,43.25 68.6,43.25 60.35,46.65 53.5,53.5 46.65,60.35 43.25,68.6 43.25,78.25 43.25,87.9 46.65,96.15 53.5,103 60.35,109.85 68.6,113.25 78.25,113.25 87.9,113.25 96.15,109.85 103,103 109.85,96.15 113.25,87.9 113.25,78.25z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.547;0.566;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__226">
+      <g id="element77">
+        <path id="path154" fill="url(#radialGradient176)" fill-opacity="1" d="M113.25,79.45 Q113.25,64.9 103.35,54.5 C97.4,48.25 89.4,44.65 79.35,43.65 69.65,43.65 61.35,46.95 54.4,53.55 47.45,60.15 43.8,68.1 43.45,77.45 43.45,87.15 46.75,95.45 53.35,102.4 59.3,108.65 66.3,112.2 74.4,113.15 75.35,113.2 76.35,113.25 77.35,113.25 87.05,113.25 95.35,109.95 102.3,103.35 109.25,96.75 112.9,88.8 113.25,79.45z"/>
+        <path id="path155" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="6.25" stroke-linecap="round" stroke-linejoin="round" d="M113.25,79.45 Q113.25,64.9 103.35,54.5 C97.4,48.25 89.4,44.65 79.35,43.65 69.65,43.65 61.35,46.95 54.4,53.55 47.45,60.15 43.8,68.1 43.45,77.45 43.45,87.15 46.75,95.45 53.35,102.4 59.3,108.65 66.3,112.2 74.4,113.15 75.35,113.2 76.35,113.25 77.35,113.25 87.05,113.25 95.35,109.95 102.3,103.35 109.25,96.75 112.9,88.8 113.25,79.45z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.528;0.547;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__227">
+      <g id="element78">
+        <path id="path156" fill="url(#radialGradient177)" fill-opacity="1" d="M113.05,80.35 Q113.05,65.85 103.5,55.25 C97.75,48.9 90,45.1 80.25,43.85 70.55,43.85 62.15,47.05 55.1,53.4 48.05,59.75 44.15,67.45 43.45,76.45 43.45,86.1 46.65,94.5 53,101.55 58.75,107.9 65.5,111.65 73.3,112.85 74.25,112.9 75.25,112.95 76.3,112.95 86,112.95 94.35,109.75 101.4,103.4 108.45,97.05 112.35,89.35 113.05,80.35z"/>
+        <path id="path157" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="6.05" stroke-linecap="round" stroke-linejoin="round" d="M113.05,80.35 Q113.05,65.85 103.5,55.25 C97.75,48.9 90,45.1 80.25,43.85 70.55,43.85 62.15,47.05 55.1,53.4 48.05,59.75 44.15,67.45 43.45,76.45 43.45,86.1 46.65,94.5 53,101.55 58.75,107.9 65.5,111.65 73.3,112.85 74.25,112.9 75.25,112.95 76.3,112.95 86,112.95 94.35,109.75 101.4,103.4 108.45,97.05 112.35,89.35 113.05,80.35z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.509;0.528;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__228">
+      <g id="element79">
+        <path id="path158" fill="url(#radialGradient178)" fill-opacity="1" d="M112.85,81.2 Q112.85,66.65 103.7,55.9 C98.2,49.45 90.7,45.45 81.15,43.9 71.45,43.9 63,46.95 55.85,53.1 48.7,59.25 44.6,66.65 43.55,75.3 43.55,85 46.6,93.45 52.7,100.6 58.2,107.05 64.7,111 72.25,112.5 73.25,112.55 74.25,112.6 75.25,112.6 84.95,112.6 93.4,109.55 100.55,103.4 107.7,97.25 111.8,89.85 112.85,81.2z"/>
+        <path id="path159" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.9" stroke-linecap="round" stroke-linejoin="round" d="M112.85,81.2 Q112.85,66.65 103.7,55.9 C98.2,49.45 90.7,45.45 81.15,43.9 71.45,43.9 63,46.95 55.85,53.1 48.7,59.25 44.6,66.65 43.55,75.3 43.55,85 46.6,93.45 52.7,100.6 58.2,107.05 64.7,111 72.25,112.5 73.25,112.55 74.25,112.6 75.25,112.6 84.95,112.6 93.4,109.55 100.55,103.4 107.7,97.25 111.8,89.85 112.85,81.2z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.491;0.509;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__229">
+      <g id="element80">
+        <path id="path160" fill="url(#radialGradient179)" fill-opacity="1" d="M112.65,82.2 Q112.65,67.6 103.85,56.7 C98.55,50.15 91.3,46 82.05,44.15 72.3,44.15 63.8,47.1 56.55,52.95 49.25,58.85 44.9,65.95 43.55,74.3 43.55,84.05 46.5,92.55 52.4,99.8 57.65,106.35 63.9,110.5 71.15,112.3 72.15,112.35 73.15,112.35 74.15,112.35 83.9,112.35 92.4,109.4 99.7,103.55 106.95,97.65 111.3,90.55 112.65,82.2z"/>
+        <path id="path161" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.7" stroke-linecap="round" stroke-linejoin="round" d="M112.65,82.2 Q112.65,67.6 103.85,56.7 C98.55,50.15 91.3,46 82.05,44.15 72.3,44.15 63.8,47.1 56.55,52.95 49.25,58.85 44.9,65.95 43.55,74.3 43.55,84.05 46.5,92.55 52.4,99.8 57.65,106.35 63.9,110.5 71.15,112.3 72.15,112.35 73.15,112.35 74.15,112.35 83.9,112.35 92.4,109.4 99.7,103.55 106.95,97.65 111.3,90.55 112.65,82.2z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.472;0.491;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__230">
+      <g id="element81">
+        <path id="path162" fill="url(#radialGradient180)" fill-opacity="1" d="M112.45,83.05 Q112.45,68.45 103.95,57.35 C98.9,50.7 91.9,46.35 82.95,44.2 73.2,44.2 64.65,47.05 57.25,52.7 49.85,58.35 45.3,65.15 43.55,73.15 43.55,82.9 46.4,91.5 52.05,98.9 57.1,105.5 63.15,109.85 70.1,111.9 71.05,111.95 72.05,112 73.1,112 82.85,112 91.4,109.15 98.8,103.5 106.15,97.85 110.7,91.05 112.45,83.05z"/>
+        <path id="path163" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="M112.45,83.05 Q112.45,68.45 103.95,57.35 C98.9,50.7 91.9,46.35 82.95,44.2 73.2,44.2 64.65,47.05 57.25,52.7 49.85,58.35 45.3,65.15 43.55,73.15 43.55,82.9 46.4,91.5 52.05,98.9 57.1,105.5 63.15,109.85 70.1,111.9 71.05,111.95 72.05,112 73.1,112 82.85,112 91.4,109.15 98.8,103.5 106.15,97.85 110.7,91.05 112.45,83.05z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.453;0.472;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__231">
+      <g id="element82">
+        <path id="path164" fill="url(#radialGradient181)" fill-opacity="1" d="M112.25,83.9 Q112.25,69.3 104.1,58.05 C99.25,51.3 92.5,46.75 83.85,44.3 74.1,44.3 65.45,47 57.95,52.45 50.45,57.9 45.65,64.45 43.55,72.1 43.55,81.85 46.25,90.45 51.7,98 56.55,104.7 62.35,109.25 69,111.6 69.95,111.65 70.95,111.7 72,111.7 81.75,111.7 90.4,109 97.9,103.55 105.4,98.1 110.2,91.55 112.25,83.9z"/>
+        <path id="path165" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M112.25,83.9 Q112.25,69.3 104.1,58.05 C99.25,51.3 92.5,46.75 83.85,44.3 74.1,44.3 65.45,47 57.95,52.45 50.45,57.9 45.65,64.45 43.55,72.1 43.55,81.85 46.25,90.45 51.7,98 56.55,104.7 62.35,109.25 69,111.6 69.95,111.65 70.95,111.7 72,111.7 81.75,111.7 90.4,109 97.9,103.55 105.4,98.1 110.2,91.55 112.25,83.9z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.434;0.453;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__232">
+      <g id="element83">
+        <path id="path166" fill="url(#radialGradient182)" fill-opacity="1" d="M112.05,84.85 Q112.05,70.2 104.25,58.8 C99.6,51.95 93.1,47.2 84.75,44.5 74.95,44.5 66.25,47.1 58.65,52.25 51,57.45 46,63.7 43.55,71.05 43.55,80.8 46.15,89.5 51.35,97.15 56,103.95 61.55,108.7 67.9,111.35 68.9,111.4 69.9,111.4 70.9,111.4 80.7,111.4 89.4,108.8 97,103.65 104.6,98.45 109.6,92.2 112.05,84.85z"/>
+        <path id="path167" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="5.15" stroke-linecap="round" stroke-linejoin="round" d="M112.05,84.85 Q112.05,70.2 104.25,58.8 C99.6,51.95 93.1,47.2 84.75,44.5 74.95,44.5 66.25,47.1 58.65,52.25 51,57.45 46,63.7 43.55,71.05 43.55,80.8 46.15,89.5 51.35,97.15 56,103.95 61.55,108.7 67.9,111.35 68.9,111.4 69.9,111.4 70.9,111.4 80.7,111.4 89.4,108.8 97,103.65 104.6,98.45 109.6,92.2 112.05,84.85z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.415;0.434;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__233">
+      <g id="element84">
+        <path id="path168" fill="url(#radialGradient183)" fill-opacity="1" d="M111.9,85.7 Q111.9,71 104.45,59.45 C100,52.5 93.75,47.55 85.65,44.55 75.9,44.55 67.15,47.05 59.4,52 51.65,56.95 46.4,62.9 43.65,69.9 43.65,79.7 46.1,88.45 51.05,96.2 55.5,103.1 60.75,108 66.85,110.95 67.85,111 68.85,111.05 69.9,111.05 79.65,111.05 88.4,108.55 96.15,103.6 103.9,98.65 109.15,92.7 111.9,85.7z"/>
+        <path id="path169" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.95" stroke-linecap="round" stroke-linejoin="round" d="M111.9,85.7 Q111.9,71 104.45,59.45 C100,52.5 93.75,47.55 85.65,44.55 75.9,44.55 67.15,47.05 59.4,52 51.65,56.95 46.4,62.9 43.65,69.9 43.65,79.7 46.1,88.45 51.05,96.2 55.5,103.1 60.75,108 66.85,110.95 67.85,111 68.85,111.05 69.9,111.05 79.65,111.05 88.4,108.55 96.15,103.6 103.9,98.65 109.15,92.7 111.9,85.7z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.396;0.415;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__234">
+      <g id="element85">
+        <path id="path170" fill="url(#radialGradient184)" fill-opacity="1" d="M111.6,86.65 Q111.6,71.95 104.55,60.2 C100.3,53.15 94.3,48 86.5,44.75 76.7,44.75 67.9,47.1 60.05,51.8 52.2,56.5 46.75,62.2 43.6,68.85 43.6,78.7 45.95,87.5 50.65,95.35 54.9,102.35 59.9,107.45 65.7,110.7 66.7,110.75 67.7,110.75 68.75,110.75 78.55,110.75 87.35,108.4 95.2,103.7 103.05,99 108.5,93.3 111.6,86.65z"/>
+        <path id="path171" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.75" stroke-linecap="round" stroke-linejoin="round" d="M111.6,86.65 Q111.6,71.95 104.55,60.2 C100.3,53.15 94.3,48 86.5,44.75 76.7,44.75 67.9,47.1 60.05,51.8 52.2,56.5 46.75,62.2 43.6,68.85 43.6,78.7 45.95,87.5 50.65,95.35 54.9,102.35 59.9,107.45 65.7,110.7 66.7,110.75 67.7,110.75 68.75,110.75 78.55,110.75 87.35,108.4 95.2,103.7 103.05,99 108.5,93.3 111.6,86.65z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.377;0.396;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__235">
+      <g id="element86">
+        <path id="path172" fill="url(#radialGradient185)" fill-opacity="1" d="M111.4,87.45 Q111.4,72.75 104.7,60.85 C100.65,53.7 94.9,48.35 87.4,44.8 77.55,44.8 68.7,47.05 60.75,51.5 52.8,56 47.05,61.4 43.6,67.75 43.6,77.55 45.85,86.45 50.3,94.4 54.35,101.5 59.1,106.8 64.6,110.35 65.6,110.4 66.6,110.4 67.65,110.4 77.5,110.4 86.35,108.15 94.3,103.7 102.25,99.2 107.95,93.8 111.4,87.45z"/>
+        <path id="path173" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.55" stroke-linecap="round" stroke-linejoin="round" d="M111.4,87.45 Q111.4,72.75 104.7,60.85 C100.65,53.7 94.9,48.35 87.4,44.8 77.55,44.8 68.7,47.05 60.75,51.5 52.8,56 47.05,61.4 43.6,67.75 43.6,77.55 45.85,86.45 50.3,94.4 54.35,101.5 59.1,106.8 64.6,110.35 65.6,110.4 66.6,110.4 67.65,110.4 77.5,110.4 86.35,108.15 94.3,103.7 102.25,99.2 107.95,93.8 111.4,87.45z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.358;0.377;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__236">
+      <g id="element87">
+        <path id="path174" fill="url(#radialGradient186)" fill-opacity="1" d="M111.2,88.4 Q111.2,73.65 104.85,61.6 C101.05,54.35 95.55,48.85 88.3,45 78.45,45 69.5,47.1 61.45,51.35 53.4,55.6 47.45,60.7 43.6,66.7 43.6,76.55 45.75,85.5 50,93.55 53.8,100.75 58.3,106.25 63.5,110.05 64.55,110.1 65.55,110.1 66.6,110.1 76.45,110.1 85.4,108 93.45,103.75 101.5,99.5 107.4,94.4 111.2,88.4z"/>
+        <path id="path175" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" d="M111.2,88.4 Q111.2,73.65 104.85,61.6 C101.05,54.35 95.55,48.85 88.3,45 78.45,45 69.5,47.1 61.45,51.35 53.4,55.6 47.45,60.7 43.6,66.7 43.6,76.55 45.75,85.5 50,93.55 53.8,100.75 58.3,106.25 63.5,110.05 64.55,110.1 65.55,110.1 66.6,110.1 76.45,110.1 85.4,108 93.45,103.75 101.5,99.5 107.4,94.4 111.2,88.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.34;0.358;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__237">
+      <g id="element88">
+        <path id="path176" fill="url(#radialGradient187)" fill-opacity="1" d="M111.05,89.3 Q111.05,74.55 105.05,62.3 C101.45,54.95 96.2,49.25 89.25,45.1 79.4,45.1 70.35,47.1 62.2,51.1 54,55.1 47.8,59.95 43.65,65.6 43.65,75.45 45.65,84.5 49.7,92.65 53.3,99.95 57.55,105.65 62.45,109.75 63.5,109.8 64.5,109.8 65.55,109.8 75.4,109.8 84.45,107.8 92.6,103.8 100.75,99.8 106.9,94.95 111.05,89.3z"/>
+        <path id="path177" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" d="M111.05,89.3 Q111.05,74.55 105.05,62.3 C101.45,54.95 96.2,49.25 89.25,45.1 79.4,45.1 70.35,47.1 62.2,51.1 54,55.1 47.8,59.95 43.65,65.6 43.65,75.45 45.65,84.5 49.7,92.65 53.3,99.95 57.55,105.65 62.45,109.75 63.5,109.8 64.5,109.8 65.55,109.8 75.4,109.8 84.45,107.8 92.6,103.8 100.75,99.8 106.9,94.95 111.05,89.3z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.321;0.34;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__238">
+      <g id="element89">
+        <path id="path178" fill="url(#radialGradient188)" fill-opacity="1" d="M110.9,90.15 Q110.9,75.4 105.25,63 C101.85,55.55 96.8,49.65 90.15,45.2 80.3,45.2 71.2,47.1 62.95,50.85 54.65,54.65 48.25,59.2 43.75,64.55 43.75,74.4 45.65,83.45 49.4,91.75 52.75,99.15 56.75,105.05 61.4,109.45 62.45,109.5 63.45,109.5 64.5,109.5 74.35,109.5 83.45,107.6 91.75,103.85 100,100.05 106.4,95.5 110.9,90.15z"/>
+        <path id="path179" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M110.9,90.15 Q110.9,75.4 105.25,63 C101.85,55.55 96.8,49.65 90.15,45.2 80.3,45.2 71.2,47.1 62.95,50.85 54.65,54.65 48.25,59.2 43.75,64.55 43.75,74.4 45.65,83.45 49.4,91.75 52.75,99.15 56.75,105.05 61.4,109.45 62.45,109.5 63.45,109.5 64.5,109.5 74.35,109.5 83.45,107.6 91.75,103.85 100,100.05 106.4,95.5 110.9,90.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.302;0.321;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__239">
+      <g id="element90">
+        <path id="path180" fill="url(#radialGradient189)" fill-opacity="1" d="M110.65,91.1 Q110.65,76.3 105.35,63.75 C102.15,56.2 97.35,50.1 91,45.4 81.15,45.4 72,47.15 63.6,50.7 55.2,54.25 48.55,58.5 43.7,63.5 43.7,73.35 45.45,82.5 49,90.9 52.15,98.4 55.9,104.5 60.25,109.15 61.3,109.2 62.35,109.2 63.4,109.2 73.25,109.2 82.4,107.45 90.8,103.9 99.15,100.35 105.8,96.1 110.65,91.1z"/>
+        <path id="path181" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" d="M110.65,91.1 Q110.65,76.3 105.35,63.75 C102.15,56.2 97.35,50.1 91,45.4 81.15,45.4 72,47.15 63.6,50.7 55.2,54.25 48.55,58.5 43.7,63.5 43.7,73.35 45.45,82.5 49,90.9 52.15,98.4 55.9,104.5 60.25,109.15 61.3,109.2 62.35,109.2 63.4,109.2 73.25,109.2 82.4,107.45 90.8,103.9 99.15,100.35 105.8,96.1 110.65,91.1z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.283;0.302;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__240">
+      <g id="element91">
+        <path id="path182" fill="url(#radialGradient190)" fill-opacity="1" d="M110.4,91.95 Q110.4,77.15 105.45,64.35 C102.5,56.75 98,50.45 91.9,45.45 82,45.45 72.8,47.1 64.25,50.4 55.75,53.7 48.9,57.7 43.7,62.35 43.7,72.25 45.35,81.45 48.65,90 51.6,97.6 55.15,103.85 59.2,108.8 60.25,108.85 61.25,108.85 62.3,108.85 72.2,108.85 81.4,107.2 89.9,103.9 98.4,100.6 105.25,96.6 110.4,91.95z"/>
+        <path id="path183" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.65" stroke-linecap="round" stroke-linejoin="round" d="M110.4,91.95 Q110.4,77.15 105.45,64.35 C102.5,56.75 98,50.45 91.9,45.45 82,45.45 72.8,47.1 64.25,50.4 55.75,53.7 48.9,57.7 43.7,62.35 43.7,72.25 45.35,81.45 48.65,90 51.6,97.6 55.15,103.85 59.2,108.8 60.25,108.85 61.25,108.85 62.3,108.85 72.2,108.85 81.4,107.2 89.9,103.9 98.4,100.6 105.25,96.6 110.4,91.95z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.264;0.283;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__241">
+      <g id="element92">
+        <path id="path184" fill="url(#radialGradient191)" fill-opacity="1" d="M110.2,92.9 Q110.2,78.05 105.6,65.1 C102.85,57.4 98.6,50.9 92.8,45.65 82.9,45.65 73.6,47.2 64.95,50.25 56.35,53.3 49.25,56.95 43.7,61.3 43.7,71.25 45.25,80.5 48.3,89.15 51.05,96.85 54.35,103.3 58.1,108.5 59.15,108.55 60.2,108.55 61.25,108.55 71.15,108.55 80.4,107 89,103.95 97.6,100.9 104.65,97.25 110.2,92.9z"/>
+        <path id="path185" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.45" stroke-linecap="round" stroke-linejoin="round" d="M110.2,92.9 Q110.2,78.05 105.6,65.1 C102.85,57.4 98.6,50.9 92.8,45.65 82.9,45.65 73.6,47.2 64.95,50.25 56.35,53.3 49.25,56.95 43.7,61.3 43.7,71.25 45.25,80.5 48.3,89.15 51.05,96.85 54.35,103.3 58.1,108.5 59.15,108.55 60.2,108.55 61.25,108.55 71.15,108.55 80.4,107 89,103.95 97.6,100.9 104.65,97.25 110.2,92.9z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.245;0.264;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__242">
+      <g id="element93">
+        <path id="path186" fill="url(#radialGradient192)" fill-opacity="1" d="M110.05,93.7 Q110.05,78.85 105.8,65.75 C103.25,57.95 99.25,51.25 93.7,45.7 83.8,45.7 74.45,47.1 65.7,49.95 57,52.8 49.7,56.2 43.8,60.2 43.8,70.1 45.2,79.45 48,88.2 50.55,96 53.55,102.65 57.05,108.15 58.1,108.2 59.15,108.2 60.2,108.2 70.1,108.2 79.4,106.8 88.15,103.95 96.9,101.1 104.2,97.7 110.05,93.7z"/>
+        <path id="path187" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round" d="M110.05,93.7 Q110.05,78.85 105.8,65.75 C103.25,57.95 99.25,51.25 93.7,45.7 83.8,45.7 74.45,47.1 65.7,49.95 57,52.8 49.7,56.2 43.8,60.2 43.8,70.1 45.2,79.45 48,88.2 50.55,96 53.55,102.65 57.05,108.15 58.1,108.2 59.15,108.2 60.2,108.2 70.1,108.2 79.4,106.8 88.15,103.95 96.9,101.1 104.2,97.7 110.05,93.7z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.226;0.245;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__243">
+      <g id="element94">
+        <path id="path188" fill="url(#radialGradient193)" fill-opacity="1" d="M109.8,94.6 Q109.8,79.75 105.9,66.45 C103.55,58.55 99.8,51.65 94.55,45.8 84.6,45.8 75.2,47.1 66.35,49.7 57.5,52.3 50,55.45 43.75,59.1 43.75,69.05 45.05,78.45 47.6,87.3 49.95,95.2 52.7,102.05 55.9,107.85 56.95,107.9 58,107.9 59.05,107.9 69,107.9 78.35,106.6 87.2,104 96.05,101.4 103.55,98.25 109.8,94.6z"/>
+        <path id="path189" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="3.05" stroke-linecap="round" stroke-linejoin="round" d="M109.8,94.6 Q109.8,79.75 105.9,66.45 C103.55,58.55 99.8,51.65 94.55,45.8 84.6,45.8 75.2,47.1 66.35,49.7 57.5,52.3 50,55.45 43.75,59.1 43.75,69.05 45.05,78.45 47.6,87.3 49.95,95.2 52.7,102.05 55.9,107.85 56.95,107.9 58,107.9 59.05,107.9 69,107.9 78.35,106.6 87.2,104 96.05,101.4 103.55,98.25 109.8,94.6z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.208;0.226;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__244">
+      <g id="element95">
+        <path id="path190" fill="url(#radialGradient194)" fill-opacity="1" d="M109.6,95.55 Q109.6,80.65 106.05,67.2 C103.95,59.2 100.4,52.15 95.45,46 85.5,46 76.05,47.2 67.05,49.55 58.1,51.9 50.35,54.7 43.75,58.05 43.75,68 44.95,77.5 47.3,86.45 49.4,94.45 51.9,101.5 54.8,107.55 55.85,107.6 56.95,107.6 58,107.6 67.95,107.6 77.4,106.4 86.35,104.05 95.3,101.7 103.05,98.9 109.6,95.55z"/>
+        <path id="path191" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M109.6,95.55 Q109.6,80.65 106.05,67.2 C103.95,59.2 100.4,52.15 95.45,46 85.5,46 76.05,47.2 67.05,49.55 58.1,51.9 50.35,54.7 43.75,58.05 43.75,68 44.95,77.5 47.3,86.45 49.4,94.45 51.9,101.5 54.8,107.55 55.85,107.6 56.95,107.6 58,107.6 67.95,107.6 77.4,106.4 86.35,104.05 95.3,101.7 103.05,98.9 109.6,95.55z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.189;0.208;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__245">
+      <g id="element96">
+        <path id="path192" fill="url(#radialGradient195)" fill-opacity="1" d="M109.45,96.4 Q109.45,81.5 106.25,67.9 C104.35,59.8 101.05,52.55 96.4,46.1 86.45,46.1 76.9,47.15 67.8,49.3 58.75,51.45 50.75,54 43.8,57 43.8,66.95 44.85,76.45 47,85.55 48.9,93.65 51.15,100.9 53.75,107.25 54.8,107.3 55.9,107.3 56.95,107.3 66.9,107.3 76.45,106.25 85.5,104.1 94.55,101.95 102.5,99.4 109.45,96.4z"/>
+        <path id="path193" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M109.45,96.4 Q109.45,81.5 106.25,67.9 C104.35,59.8 101.05,52.55 96.4,46.1 86.45,46.1 76.9,47.15 67.8,49.3 58.75,51.45 50.75,54 43.8,57 43.8,66.95 44.85,76.45 47,85.55 48.9,93.65 51.15,100.9 53.75,107.25 54.8,107.3 55.9,107.3 56.95,107.3 66.9,107.3 76.45,106.25 85.5,104.1 94.55,101.95 102.5,99.4 109.45,96.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.17;0.189;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__246">
+      <g id="element97">
+        <path id="path194" fill="url(#radialGradient196)" fill-opacity="1" d="M109.2,97.35 Q109.2,82.45 106.4,68.65 C104.7,60.45 101.65,53 97.3,46.3 87.3,46.3 77.7,47.25 68.5,49.1 59.35,51 51.1,53.3 43.8,55.95 43.8,65.9 44.75,75.5 46.65,84.7 48.35,92.9 50.35,100.35 52.65,107 53.7,107 54.8,107 55.85,107 65.85,107 75.45,106.05 84.6,104.2 93.75,102.3 101.95,100 109.2,97.35z"/>
+        <path id="path195" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M109.2,97.35 Q109.2,82.45 106.4,68.65 C104.7,60.45 101.65,53 97.3,46.3 87.3,46.3 77.7,47.25 68.5,49.1 59.35,51 51.1,53.3 43.8,55.95 43.8,65.9 44.75,75.5 46.65,84.7 48.35,92.9 50.35,100.35 52.65,107 53.7,107 54.8,107 55.85,107 65.85,107 75.45,106.05 84.6,104.2 93.75,102.3 101.95,100 109.2,97.35z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.151;0.17;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__247">
+      <g id="element98">
+        <path id="path196" fill="url(#radialGradient197)" fill-opacity="1" d="M109.05,98.2 Q109.05,83.25 106.6,69.3 C105.1,61 102.3,53.35 98.2,46.35 88.25,46.35 78.6,47.2 69.25,48.85 60,50.5 51.55,52.45 43.9,54.8 43.9,64.8 44.7,74.45 46.35,83.75 47.8,92.05 49.55,99.65 51.6,106.6 52.65,106.65 53.75,106.65 54.85,106.65 64.8,106.65 74.45,105.8 83.75,104.15 93,102.5 101.45,100.55 109.05,98.2z"/>
+        <path id="path197" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.29" stroke-linecap="round" stroke-linejoin="round" d="M109.05,98.2 Q109.05,83.25 106.6,69.3 C105.1,61 102.3,53.35 98.2,46.35 88.25,46.35 78.6,47.2 69.25,48.85 60,50.5 51.55,52.45 43.9,54.8 43.9,64.8 44.7,74.45 46.35,83.75 47.8,92.05 49.55,99.65 51.6,106.6 52.65,106.65 53.75,106.65 54.85,106.65 64.8,106.65 74.45,105.8 83.75,104.15 93,102.5 101.45,100.55 109.05,98.2z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.132;0.151;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__248">
+      <g id="element99">
+        <path id="path198" fill="url(#radialGradient198)" fill-opacity="1" d="M108.8,99.15 Q108.8,84.15 106.7,70.05 C105.45,61.65 102.9,53.8 99.05,46.55 89.05,46.55 79.35,47.25 69.9,48.65 60.5,50.05 51.8,51.75 43.85,53.75 43.85,63.8 44.55,73.5 45.95,82.9 47.2,91.3 48.7,99.1 50.45,106.35 51.55,106.35 52.65,106.35 53.7,106.35 63.7,106.35 73.4,105.65 82.8,104.25 92.15,102.85 100.85,101.15 108.8,99.15z"/>
+        <path id="path199" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" d="M108.8,99.15 Q108.8,84.15 106.7,70.05 C105.45,61.65 102.9,53.8 99.05,46.55 89.05,46.55 79.35,47.25 69.9,48.65 60.5,50.05 51.8,51.75 43.85,53.75 43.85,63.8 44.55,73.5 45.95,82.9 47.2,91.3 48.7,99.1 50.45,106.35 51.55,106.35 52.65,106.35 53.7,106.35 63.7,106.35 73.4,105.65 82.8,104.25 92.15,102.85 100.85,101.15 108.8,99.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.113;0.132;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__249">
+      <g id="element100">
+        <path id="path200" fill="url(#radialGradient199)" fill-opacity="1" d="M108.6,99.95 Q108.6,84.95 106.85,70.7 C105.8,62.2 103.5,54.15 99.95,46.6 89.9,46.6 80.15,47.2 70.6,48.35 61.1,49.55 52.2,51 43.85,52.65 43.85,62.65 44.45,72.4 45.6,81.95 46.65,90.45 47.9,98.45 49.35,106 50.45,106 51.55,106 52.6,106 62.65,106 72.4,105.4 81.9,104.25 91.4,103.05 100.3,101.6 108.6,99.95z"/>
+        <path id="path201" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M108.6,99.95 Q108.6,84.95 106.85,70.7 C105.8,62.2 103.5,54.15 99.95,46.6 89.9,46.6 80.15,47.2 70.6,48.35 61.1,49.55 52.2,51 43.85,52.65 43.85,62.65 44.45,72.4 45.6,81.95 46.65,90.45 47.9,98.45 49.35,106 50.45,106 51.55,106 52.6,106 62.65,106 72.4,105.4 81.9,104.25 91.4,103.05 100.3,101.6 108.6,99.95z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.094;0.113;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__250">
+      <g id="element101">
+        <path id="path202" fill="url(#radialGradient200)" fill-opacity="1" d="M106.95,71.4 Q105.7,58.5 100.85,46.7 C90.8,46.7 80.95,47.2 71.3,48.15 61.7,49.1 52.55,50.2 43.85,51.55 43.85,61.6 44.3,71.45 45.25,81.1 46.1,89.65 47.15,97.85 48.3,105.65 49.35,105.7 50.45,105.7 51.55,105.7 61.6,105.7 71.4,105.2 81,104.25 90.6,103.3 99.75,102.2 108.4,100.85 108.4,90.85 107.9,81.05 106.95,71.4z"/>
+        <path id="path203" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M106.95,71.4 Q105.7,58.5 100.85,46.7 C90.8,46.7 80.95,47.2 71.3,48.15 61.7,49.1 52.55,50.2 43.85,51.55 43.85,61.6 44.3,71.45 45.25,81.1 46.1,89.65 47.15,97.85 48.3,105.65 49.35,105.7 50.45,105.7 51.55,105.7 61.6,105.7 71.4,105.2 81,104.25 90.6,103.3 99.75,102.2 108.4,100.85 108.4,90.85 107.9,81.05 106.95,71.4z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.075;0.094;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__251">
+      <g id="element102">
+        <path id="path204" fill="url(#radialGradient201)" fill-opacity="1" d="M107.1,72.15 Q106.15,59.1 101.75,46.9 C91.7,46.9 81.75,47.25 72,47.95 62.25,48.65 52.9,49.5 43.85,50.5 43.85,60.55 44.2,70.5 44.95,80.25 45.6,88.9 46.35,97.3 47.2,105.4 48.25,105.4 49.35,105.4 50.45,105.4 60.5,105.4 70.4,105.05 80.15,104.35 89.85,103.65 99.2,102.8 108.2,101.8 108.2,91.75 107.85,81.9 107.1,72.15z"/>
+        <path id="path205" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M107.1,72.15 Q106.15,59.1 101.75,46.9 C91.7,46.9 81.75,47.25 72,47.95 62.25,48.65 52.9,49.5 43.85,50.5 43.85,60.55 44.2,70.5 44.95,80.25 45.6,88.9 46.35,97.3 47.2,105.4 48.25,105.4 49.35,105.4 50.45,105.4 60.5,105.4 70.4,105.05 80.15,104.35 89.85,103.65 99.2,102.8 108.2,101.8 108.2,91.75 107.85,81.9 107.1,72.15z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.057;0.075;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__252">
+      <g id="element103">
+        <path id="path206" fill="url(#radialGradient202)" fill-opacity="1" d="M107.3,72.8 Q106.7,59.6 102.65,46.95 C92.6,46.95 82.6,47.2 72.75,47.65 62.9,48.1 53.3,48.7 43.95,49.35 43.95,59.45 44.2,69.45 44.65,79.3 45.05,88.05 45.55,96.65 46.15,105.05 47.25,105.05 48.35,105.05 49.4,105.05 59.45,105.05 69.45,104.8 79.3,104.35 89.1,103.9 98.65,103.3 108,102.65 108,92.6 107.75,82.65 107.3,72.8z"/>
+        <path id="path207" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M107.3,72.8 Q106.7,59.6 102.65,46.95 C92.6,46.95 82.6,47.2 72.75,47.65 62.9,48.1 53.3,48.7 43.95,49.35 43.95,59.45 44.2,69.45 44.65,79.3 45.05,88.05 45.55,96.65 46.15,105.05 47.25,105.05 48.35,105.05 49.4,105.05 59.45,105.05 69.45,104.8 79.3,104.35 89.1,103.9 98.65,103.3 108,102.65 108,92.6 107.75,82.65 107.3,72.8z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.038;0.057;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__253">
+      <g id="element104">
+        <path id="path208" fill="url(#radialGradient203)" fill-opacity="1" d="M107.45,73.6 Q107.15,60.25 103.55,47.2 C93.5,47.2 83.45,47.3 73.45,47.55 63.5,47.8 53.65,48.05 43.95,48.4 43.95,58.45 44.05,68.5 44.3,78.5 44.5,87.35 44.75,96.15 45.05,104.8 46.15,104.8 47.25,104.8 48.35,104.8 58.4,104.8 68.45,104.7 78.4,104.45 88.35,104.2 98.15,103.95 107.8,103.6 107.8,93.55 107.7,83.55 107.45,73.6z"/>
+        <path id="path209" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M107.45,73.6 Q107.15,60.25 103.55,47.2 C93.5,47.2 83.45,47.3 73.45,47.55 63.5,47.8 53.65,48.05 43.95,48.4 43.95,58.45 44.05,68.5 44.3,78.5 44.5,87.35 44.75,96.15 45.05,104.8 46.15,104.8 47.25,104.8 48.35,104.8 58.4,104.8 68.45,104.7 78.4,104.45 88.35,104.2 98.15,103.95 107.8,103.6 107.8,93.55 107.7,83.55 107.45,73.6z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.019;0.038;1" values="none;inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+    <g id="Layer.__254">
+      <g id="element105">
+        <path id="path210" fill="#35378C" fill-opacity="1" d="M107.6,47.25 L43.95,47.25 43.95,104.45 107.6,104.45 107.6,47.25z"/>
+        <path id="path211" fill="none" stroke="#FFFFFF" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M107.6,47.25 L43.95,47.25 43.95,104.45 107.6,104.45 107.6,47.25z"/>
+      </g>
+      <animate attributeName="display" begin="0s" repeatCount="indefinite" dur="2.208s" keyTimes="0;0.019;1" values="inline;none;none" transform="matrix(1 0 0 1 0 0) "/>
+    </g>
+  </g>
+</svg>
